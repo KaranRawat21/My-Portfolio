@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds */
+  --color-bg: #ffffff;          /* Main page background */
+  --color-card: #f5f5f7;        /* Section cards (About, Skills, Projects, etc.) */
+
+  /* Text */
+  --color-text: #1a1a1a;        /* Normal paragraph text */
+  --color-heading: #0d0d0d;     /* Section headings, titles */
+
+  /* Accent Colors */
+  --color-primary: #4f46e5;     /* Buttons (Download Resume, Send Message) */
+  --color-accent: #2563eb;      /* Hover state for links/buttons */
+
+  /* Borders / Subtle Lines */
+  --color-border: #e5e7eb;
+
+  --color-Projectcard: #d9d9e7;
+  --color-placeholder: #9c9ca3;
+}
+
+.dark{
+  --color-bg: #0f172a;
+  --color-card: #1e293b;
+  --color-text: #e2e8f0;
+  --color-heading: #ffffff;
+  --color-primary: #6366f1;
+  --color-accent: #3b82f6;
+  --color-border: #334155;
+  --color-Projectcard: #1e293b;
+  --color-placeholder: #7f7f8e;
+}
+
+.active{
+  color:#3b82f6 ;
+}
